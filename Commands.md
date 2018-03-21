@@ -1,0 +1,2 @@
+* gulp buildDocs
+* gulp watchDocs
